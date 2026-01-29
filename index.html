@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TO-DO App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="Light">
+    <div class="container">
+        <h1>TO-DO APP</h1>
+
+        <div class="theme_buttons">
+            <button onclick="change_theme('Light', 'Dark-btn')" class="Light-btn my-btns">Light</button>
+        <button onclick="change_theme('Dark', 'Blue-btn')" class="Dark-btn my-btns">Dark</button>
+        <button onclick="change_theme('Blue', 'Red-btn')" class="Blue-btn my-btns">Blue</button>
+        <button onclick="change_theme('Red', 'Green-btn')" class="Red-btn my-btns">Red</button>
+        <button onclick="change_theme('Green', 'Light-btn')" class="Green-btn my-btns">Green</button>
+        </div>
+        
+        <form onsubmit="create_tasks(event)">
+            <input type="text" placeholder="Enter Your Task" id="input"   />
+            <button type="submit">Add</button>
+        </form>
+
+        <div class="output"></div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="app.mjs"></script>
+</body>
+</html>
